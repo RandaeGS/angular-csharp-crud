@@ -31,3 +31,5 @@
 /home/randaegs/github/angular-csharp-crud/api-csharp/api-csharp/obj/Debug/net10.0/api-csharp.pdb
 /home/randaegs/github/angular-csharp-crud/api-csharp/api-csharp/obj/Debug/net10.0/api-csharp.genruntimeconfig.cache
 /home/randaegs/github/angular-csharp-crud/api-csharp/api-csharp/obj/Debug/net10.0/ref/api-csharp.dll
+/home/randaegs/github/angular-csharp-crud/api-csharp/api-csharp/obj/Debug/net10.0/api-csharp.sourcelink.json
+/home/randaegs/github/angular-csharp-crud/api-csharp/api-csharp/bin/Debug/net10.0/Scalar.AspNetCore.dll

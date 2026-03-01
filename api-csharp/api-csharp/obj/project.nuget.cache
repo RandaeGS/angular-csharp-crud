@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "OnJaxnaBu3I=",
+  "dgSpecHash": "P1kIypuXaN8=",
   "success": true,
   "projectFilePath": "/home/randaegs/github/angular-csharp-crud/api-csharp/api-csharp/api-csharp.csproj",
   "expectedPackageFiles": [
     "/home/randaegs/.nuget/packages/microsoft.aspnetcore.openapi/10.0.3/microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
     "/home/randaegs/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
-    "/home/randaegs/.nuget/packages/system.text.json/8.0.5/system.text.json.8.0.5.nupkg.sha512",
+    "/home/randaegs/.nuget/packages/scalar.aspnetcore/2.12.50/scalar.aspnetcore.2.12.50.nupkg.sha512",
     "/home/randaegs/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.3/microsoft.aspnetcore.app.ref.10.0.3.nupkg.sha512"
   ],
   "logs": []

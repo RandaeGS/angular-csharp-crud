@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("api-csharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fa19931e77ac691e1fcdf0a3620147977294fb18")]
 [assembly: System.Reflection.AssemblyProductAttribute("api-csharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("api-csharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
